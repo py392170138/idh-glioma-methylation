@@ -1,0 +1,17 @@
+/data/*
+!/data/metadata/
+/data/metadata/*
+!/data/metadata/SHA256SUMS.txt
+/results/
+/figures/
+/logs/
+/.r-library/
+/renv/
+/.Rproj.user/
+/.Rhistory
+/.RData
+*.Rproj
+*.zip
+__pycache__/
+*.py[cod]
+.DS_Store
